@@ -1,0 +1,17 @@
+[package]
+name = "clayers"
+version = "0.1.0"
+edition = "2021"
+authors = ["qy113uq"]
+license = "MIT"
+description = "Layer flat key-value config files and print the effective map."
+
+[lib]
+name = "clayers"
+path = "src/lib.rs"
+
+[[bin]]
+name = "clayers"
+path = "src/main.rs"
+
+[dependencies]
